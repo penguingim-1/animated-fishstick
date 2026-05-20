@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Вход в аккаунт</title>
+</head>
+<body>
+    <h1>Вход</h1>
+    {% if error %}
+        <p style="color: red;">{{ error }}</p>
+    {% endif %}
+    <form method="POST">
+        <p>Логин <input type="text" name="username" required></p>
+        <p>Пароль <input type="password" name="password" required></p>
+        <p><input type="submit" value="Войти"></p>
+    </form>
+    <p><a href="/">Главная</a></p>
+</body>
+</html>
